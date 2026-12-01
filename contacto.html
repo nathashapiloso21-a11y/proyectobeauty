@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Beauty Girl</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <header>
+            <img src="logo.jpeg" alt="Logo" class="logo">
+            <img src="banner.gif" alt="Banner" class="banner">
+        </header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="producto.html">Productos</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav> 
+        <main>
+            <section class="contacto-portada">
+             <p>BEAUTY GIRL</p>
+             <h1>¡Nos encantaría conocerte!</h1>
+             <p>Estamos aquí para ayudarte a descubrir tu belleza.</p>
+            </section>
+            <section class="contacto-contenido">
+                <div class="contacto-info">
+                    <h2>Contáctanos</h2>
+                    <p>
+                     ¿Tienes alguna pregunta sobre nuestros productos
+                     o servicios? Escríbenos y estaremos encantados
+                     de atenderte.
+                    </p>
+                    <h3>Información de contacto</h3>
+                    <p>📧 Correo: beautygirl@gmail.com</p>
+                    <p>📱 Instagram: @beautygirl</p>
+                    <p>📍 Ubicación: Ecuador</p>
+                    <div class="contacto-decoracion">
+                     BEAUTY · STYLE · YOU
+                    </div>
+                </div>
+                <div class="contacto-formulario">
+                    <h2>Envíanos un mensaje</h2>
+                    <form>
+                        <form onsubmit="event.preventDefault(); this.reset(); document.getElementById('respuesta').style.display='block';">
+                         <label>Nombre:</label>
+                         <input type="text" placeholder="Escribe tu nombre" required> 
+                         <label>Correo electrónico:</label>
+                         <input type="email" placeholder="Escribe tu correo" required>
+                         <label>Asunto:</label>
+                         <input type="text" placeholder="¿Sobre qué deseas consultar?" required>
+                         <label>Mensaje:</label>
+                         <textarea rows="5" placeholder="Escribe tu mensaje" required></textarea>
+                         <button type="submit">Enviar mensaje</button>
+                       </form>
+                       <p id="respuesta" style="display:none; color:#b85d83; margin-top:15px;">
+                         ¡Tu mensaje ha sido enviado correctamente! 
+                       </p>
+                    </form>
+                </div>
+            </section>
+            <section class="contacto-final">
+                <h2>¡Gracias por visitar Beauty Girl!</h2>
+                <p>Tu belleza, tu estilo y tu esencia son lo que te hacen única.</p>
+            </section>
+        </main>
+        <footer>
+            <p>© 2026 Beauty Girl | Todos los derechos reservados</p>
+        </footer>
+    </body>
+</html>
